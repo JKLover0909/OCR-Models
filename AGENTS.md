@@ -13,6 +13,6 @@ Benchmark comparing three OCR engines — Tesseract (`pytesseract`), PaddleOCR a
 - Run: `jupyter notebook Compare.ipynb`
 
 ## Rules
-- Notebooks contain machine-specific absolute paths (e.g. an `R:\...` image path); use paths relative to the repo (`Data/2.jpg`) when editing.
+- Notebooks load the sample image by a path relative to the notebook's own folder: `Data/2.jpg` in `Compare.ipynb`, `../Data/2.jpg` in the per-engine notebooks. Start Jupyter so each notebook runs from its own folder (the default); keep new paths relative.
 - Do not commit downloaded model weights or caches (`.EasyOCR/`, `.paddleocr/`, gitignored).
 - Keep the test image set in `Data/` unchanged so timings stay comparable.
